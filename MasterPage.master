@@ -1,0 +1,426 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="MasterPage.master.cs" Inherits="MasterPage" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <meta charset="utf-8">
+    <!-- responsive tag -->
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <%-- Geo Tag--%>
+    <meta name="geo.region" content="IN" />
+    <!-- Just the country code -->
+    <meta name="geo.placename" content="India" />
+    <meta name="geo.position" content="20.5937;78.9629" />
+    <meta name="ICBM" content="20.5937, 78.9629" />
+
+    <meta name="language" content="EN" />
+    <meta name="author" content="" />
+    <meta name="google-site-verification" content="QSmBYrQwhC9R_r9dVKA7Md9ed-v2Ph2NyhYnjD8cfz4" />
+    <meta name="google-site-verification" content="oU7l6FDVDCeWDGSIxB-YUY84wovOUmAeMzMgbD1loQc" />
+    <!-- favicon -->
+    <link rel="apple-touch-icon" href="/apple-touch-icon.html">
+    <link rel="shortcut icon" type="image/x-icon" href="/assets/images/fav.png">
+    <!-- Bootstrap v4.4.1 css -->
+    <link rel="stylesheet" type="text/css" href="/assets/css/bootstrap.min.css">
+    <!-- font-awesome css -->
+    <link rel="stylesheet" type="text/css" href="/assets/css/font-awesome.min.css">
+    <!-- Uicons Regular Rounded css -->
+    <link rel="stylesheet" type="text/css" href="/assets/css/uicons-regular-rounded.css">
+    <!-- flaticon css -->
+    <link rel="stylesheet" type="text/css" href="/assets/fonts/flaticon.css">
+    <!-- animate css -->
+    <link rel="stylesheet" type="text/css" href="/assets/css/animate.css">
+    <!-- owl.carousel css -->
+    <link rel="stylesheet" type="text/css" href="/assets/css/owl.carousel.css">
+    <!-- off canvas css -->
+    <link rel="stylesheet" type="text/css" href="/assets/css/off-canvas.css">
+    <!-- magnific popup css -->
+    <link rel="stylesheet" type="text/css" href="/assets/css/magnific-popup.css">
+    <!-- Main Menu css -->
+    <link rel="stylesheet" href="/assets/css/rsmenu-main.css">
+    <!-- nivo slider CSS -->
+    <link rel="stylesheet" type="text/css" href="/assets/inc/custom-slider/css/nivo-slider.css">
+    <link rel="stylesheet" type="text/css" href="/assets/inc/custom-slider/css/preview.css">
+    <!-- spacing css -->
+    <link rel="stylesheet" type="text/css" href="/assets/css/rs-spacing.css">
+    <!-- style css -->
+    <link rel="stylesheet" type="text/css" href="/assets/css/style.css">
+    <!-- This stylesheet dynamically changed from style.less -->
+    <!-- responsive css -->
+    <style>
+        @media only screen and (max-width: 991px) {
+            .md-pb-80 {
+                padding-bottom: 30px;
+            }
+        }
+
+        @media only screen and (max-width: 991px) {
+            .md-pt-80 {
+                padding-top: 30px;
+            }
+        }
+
+        @media only screen and (min-width:320px) and (max-width: 1200px) {
+            .full-width-header .rs-header .toolbar-area.topbar-style1 .toolbar-contact .rs-contact-info li a {
+                font-size: 10px;
+            }
+
+            .full-width-header .right_menu_togle .close-btn .nav-close .line {
+                width: 25px;
+                height: 25px;
+                line-height: 25px;
+            }
+
+            .full-width-header .right_menu_togle .close-btn {
+                display: flex;
+                right: 0px;
+            }
+
+            .full-width-header .rs-header .toolbar-area.topbar-style1 .toolbar-contact .rs-contact-info li {
+                font-size: 12px;
+            }
+
+            .full-width-header .mobile-navbar-menu .nav-menu li a {
+                padding: 10px;
+            }
+        }
+    </style>
+    <link rel="stylesheet" type="text/css" href="/assets/css/responsive.css">
+    <meta name="google-site-verification" content="fnm4E763AxbHZExaBzUWCz3tkzk0pTJ698r6SoFUfwo" />
+    <script src="assets/js/jssor.slider-28.1.0.min.js"></script>
+    <script src="assets/js/JavaScript.js"></script>
+    <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/fancybox/2.1.5/jquery.fancybox.min.css" media="screen">
+
+
+    <script type="application/ld+json">
+	{
+  "@context" : "http://schema.org",
+  "@type" : "Book",
+  "name" : "Weight Gain Capsules",
+  "image" : "http://www.fastweightgaincapsules.in/assets/images/logo-new.png",
+  "publisher" : {
+    "@type" : "Organization",
+    "name" : "Aditya"
+  },
+  "aggregateRating" : {
+    "@type" : "AggregateRating",
+    "ratingValue" : "4.8",
+    "bestRating" : "5",
+    "worstRating" : "3.5",
+    "ratingCount" : "895"
+  }
+}
+    </script>
+
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-Z0C3NHK3M7"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-Z0C3NHK3M7');
+    </script>
+
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-G889FMC0PN"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-G889FMC0PN');
+    </script>
+
+
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+
+<body class="defult-home">
+
+    <div class="offwrap"></div>
+
+    <!--Preloader start here-->
+
+    <!--Preloader area end here-->
+
+    <!-- Main content Start -->
+    <div class="main-content">
+
+        <!--Full width header Start-->
+        <div class="full-width-header">
+            <!--Header Start-->
+            <header id="rs-header" class="rs-header header-style1">
+                <!-- Toolbar Area Start -->
+                <div class="toolbar-area topbar-style1 topbar-style2">
+                    <div class="container">
+                        <div class="row rs-vertical-middle contact-upper">
+                            <div class="col-lg-6 col-md-6">
+                                <div class="toolbar-contact">
+
+                                    <ul class="rs-contact-info">
+
+                                        <li>Dr. Ayesha 
+												<i class="fi fi-rr-phone-call"></i>
+                                            <a href="tel:+919535214033">+91 9535214033</a>
+                                        </li>
+
+                                    </ul>
+
+                                </div>
+                            </div>
+
+                            <div class="col-lg-6 col-md-6 text-end">
+                                <div class="toolbar-contact">
+                                    <ul class="rs-contact-info">
+
+                                        <li>
+                                            <i class="fi fi-rr-envelope"></i>
+                                            <a href="mailto:sales@tamazglobal.com">sales@tamazglobal.com</a>
+                                        </li>
+
+                                    </ul>
+                                </div>
+                            </div>
+                            <!--<div class="col-lg-3  hidden-md">
+									<div class="toolbar-sl-share">
+										<ul class="clearfix">
+											<li><a href="#"><i class="fa fa-facebook"></i></a></li>
+											<li><a href="#"><i class="fa fa-twitter"></i></a></li>
+											<li><a href="#"><i class="fa fa-instagram"></i></a></li>
+
+										</ul>
+									</div>
+								</div>-->
+                        </div>
+                    </div>
+                </div>
+                <!-- Toolbar Area End -->
+                <!-- Menu Start -->
+                <div class="menu-area menu-sticky">
+                    <div class="container">
+                        <div class="row-table">
+                            <div class="col-cell header-logo">
+                                <div class="logo-area">
+                                    <a href="/Default.aspx">
+
+                                        <img class="normal-logo" src="/assets/images/logo-new.png" alt="logo">
+                                        <img class="sticky-logo" src="/assets/images/logo-new.png" alt="logo">
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="col-cell">
+                                <div class="rs-menu-area">
+                                    <div class="main-menu">
+                                        <nav class="rs-menu hidden-md">
+                                            <ul class="nav-menu onepage-menu">
+                                                <li class="Default.aspx?#current-menu-item "><a href="/Default.aspx">Home</a></li>
+                                                <li><a href="/Default.aspx?#rs-about">About Us</a> </li>
+                                                <%--<li><a href="/Default.aspx?#rs-portfolio">Benefits</a> </li>--%>
+                                                <li><a href="/Default.aspx?#rs-ingred">Ingredients</a> </li>
+                                                <li><a href="/Default.aspx?#rs-blog">Dosage </a></li>
+                                                <li><a href="/Default.aspx?#rs-prices">Prices </a></li>
+
+                                                <li><a href="/Default.aspx?#rs-faq">FAQ's</a> </li>
+                                                <li><a href="/blog.aspx">Blogs</a> </li>
+                                            </ul>
+                                            <!-- //.nav-menu -->
+                                        </nav>
+                                    </div>
+                                    <!-- //.main-menu -->
+                                </div>
+                            </div>
+                            <div class="col-cell">
+                                <div class="expand-btn-inner">
+                                    <ul>
+
+
+                                        <li class="humburger">
+                                            <a id="nav-expander" class="nav-expander bar" href="#">
+                                                <div class="bar">
+                                                    <span class="dot1 mb-1"></span>
+                                                    <span class="dot2 mb-1"></span>
+                                                    <span class="dot3 "></span>
+                                                    <%-- <span class="dot4"></span>
+                                                    <span class="dot5"></span>
+                                                    <span class="dot6"></span>
+                                                    <span class="dot7"></span>
+                                                    <span class="dot8"></span>
+                                                    <span class="dot9"></span>--%>
+                                                </div>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Menu End -->
+                <!-- Canvas Menu start -->
+                <nav class="right_menu_togle menu-wrap-off  hidden-md">
+                    <div class="close-btn">
+                        <a id="nav-close" class="nav-close">
+                            <div class="line">
+                                <span class="line1"></span>
+                                <span class="line2"></span>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="rs-offcanvas-inner">
+                        <div class="canvas-logo">
+                            <a href="/Default.aspx">
+                                <img src="/assets/images/logo-new.png" alt="logo"></a>
+                        </div>
+
+                    </div>
+                </nav>
+                <!-- Canvas Menu end -->
+                <!-- Canvas Mobile Menu start -->
+                <nav class="right_menu_togle mobile-navbar-menu" id="mobile-navbar-menu">
+                    <div class="close-btn">
+                        <a id="nav-close2" class="nav-close">
+                            <div class="line">
+                                <span class="line1"></span>
+                                <span class="line2"></span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="mobile-logo d-flex justify-content-center align-items-center">
+                        <div class="canvas-logo">
+                            <a href="/Default.aspx">
+                                <img src="/assets/images/logo-new-mobile.png" alt="logo"></a>
+                        </div>
+                    </div>
+
+                    <ul class="nav-menu">
+                        <li class="Default.aspx?#current-menu-item close1"><a href="/Default.aspx">Home</a></li>
+                        <li class="close1"><a href="Default.aspx?#rs-about">About Us</a> </li>
+                        <%--<li class="close1"><a href="Default.aspx?#rs-portfolio">Benefits</a> </li>--%>
+                        <li class="close1"><a href="Default.aspx?#rs-ingred">Ingredients</a> </li>
+                        <li class="close1"><a href="Default.aspx?#rs-blog">Dosage </a></li>
+                        <li class="close1"><a href="Default.aspx?#rs-prices">Prices </a></li>
+                        <li class="close1"><a href="Default.aspx?#rs-faq">FAQ's</a> </li>
+                        <li class="close1"><a href="/blog.aspx">Blogs</a> </li>
+                    </ul>
+                    <!-- //.nav-menu -->
+                    <!-- //.nav-menu -->
+
+                </nav>
+                <!-- Canvas Menu end -->
+            </header>
+            <!--Header End-->
+        </div>
+        <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+        </asp:ContentPlaceHolder>
+        <!-- Footer Start -->
+        <footer id="rs-footer" class="rs-footer footer-main-home">
+
+            <div class="footer-bottom">
+                <div class="container">
+                    <div class="row y-middle">
+
+                        <div class="col-lg-12">
+                            <div class="copyright  text-center ">
+                                <p class="m-0">
+                                    Copyright ©
+									<script>
+                                        const d = new Date();
+                                        const year = d.getFullYear();
+                                        document.write(year)
+
+
+                                    </script>
+                                    Fast Weight Gain Capsules.
+                                    <br />
+                                    <a href="privacy-policy.aspx" class="text-white">Privacy Policy</a>  |  <a href="return-policy.aspx">Return Policy</a>   |  <a href="terms-and-conditions.aspx">Terms and Conditions</a>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="whatss">
+                <a class='blantershow-chat' href='https://api.whatsapp.com/send?phone=919535214033' title='Show Chat' target="_blank">
+                    <p class="m-0"><i class="fa fa-whatsapp"></i></p>
+                    <p class="m-0">Need help ? Chat with Us</p>
+                </a>
+            </div>
+        </footer>
+        <!-- Footer End -->
+        <div class="footer-contact d-lg-none  d-md-none  d-sm-none">
+            <ul>
+
+
+                <li><a href="tel:+919535214033" class="mn-has-sub">Call now</a></li>
+                <li><a href="https://api.whatsapp.com/send?phone=919535214033" rel="noopener noreferrer">Whatsapp</a></li>
+            </ul>
+        </div>
+        <!-- start scrollUp  -->
+        <div id="scrollUp">
+            <i class="fa fa-angle-up"></i>
+        </div>
+        <!-- End scrollUp  -->
+
+    </div>
+    <!-- Search Modal Start -->
+
+    <!-- Search Modal End -->
+
+    <!-- modernizr js -->
+    <script src="/assets/js/modernizr-2.8.3.min.js"></script>
+    <!-- jquery latest version -->
+    <script src="/assets/js/jquery.min.js"></script>
+    <!-- Bootstrap v4.4.1 js -->
+    <script src="/assets/js/bootstrap.min.js"></script>
+    <!-- op nav js -->
+    <script src="/assets/js/jquery.nav.js"></script>
+    <!-- owl.carousel js -->
+    <script src="/assets/js/owl.carousel.min.js"></script>
+    <!-- wow js -->
+    <script src="/assets/js/wow.min.js"></script>
+    <!-- Skill bar js -->
+    <script src="/assets/js/skill.bars.jquery.js"></script>
+    <!-- imagesloaded js -->
+    <script src="/assets/js/imagesloaded.pkgd.min.js"></script>
+    <!-- waypoints.min js -->
+    <script src="/assets/js/waypoints.min.js"></script>
+    <!-- counterup.min js -->
+    <script src="/assets/js/jquery.counterup.min.js"></script>
+    <!-- Nivo slider js -->
+    <script src="/assets/inc/custom-slider/js/jquery.nivo.slider.js"></script>
+    <!-- tilt js -->
+    <script src="/assets/js/tilt.jquery.min.js"></script>
+    <!-- magnific popup js -->
+    <script src="/assets/js/jquery.magnific-popup.min.js"></script>
+    <!-- contact form js -->
+    <script src="/assets/js/contact.form.js"></script>
+    <!-- main js -->
+    <script src="/assets/js/main.js"></script>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/fancybox/2.1.5/jquery.fancybox.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            $(".fancybox").fancybox({
+                openEffect: "none",
+                closeEffect: "none"
+            });
+
+            $(".zoom").hover(function () {
+
+                $(this).addClass('transition');
+            }, function () {
+
+                $(this).removeClass('transition');
+            });
+        });
+
+    </script>
+</body>
+
+</html>
